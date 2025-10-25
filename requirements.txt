@@ -1,0 +1,16 @@
+cycler
+Flask
+flask-cors
+kiwisolver
+matplotlib
+numpy
+opencv-python
+packaging
+pillow
+python_tsp
+requests
+scipy
+serial
+setuptools
+torch
+ultralytics

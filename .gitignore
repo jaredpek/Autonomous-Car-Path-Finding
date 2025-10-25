@@ -1,0 +1,25 @@
+*__pycache__*
+
+# Local debug artifacts
+history/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Matplotlib cache
+~/.cache/matplotlib
+
+.DS_Store
+*.pyc
+*venv*
+*node_modules*
+*.next*
